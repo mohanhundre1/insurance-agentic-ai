@@ -1,0 +1,18 @@
+{
+  "claim_id": "CLM-100001",
+  "claim_type": "auto",
+  "claimant": {
+    "full_name": "Asha Verma",
+    "policy_number": "POL-AB12CD34",
+    "email": "asha.verma@example.com",
+    "phone": "+91-9876543210",
+    "date_of_birth": "1990-04-12"
+  },
+  "incident": {
+    "incident_date": "2026-05-10",
+    "description": "Rear-ended at a traffic signal in Andheri East. Bumper and tail lights damaged. FIR filed at local police station.",
+    "location": "Andheri East, Mumbai, MH, IN",
+    "amount_claimed": 78500.00,
+    "supporting_documents": ["fir.pdf", "garage_estimate.pdf", "photos.zip"]
+  }
+}
